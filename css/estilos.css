@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+/* INICIO NAV */
+.nav{
+    background-color: #000;
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+
+}
+.nav-list{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin-right: 24px;
+}
+.nav-list a{
+    text-decoration: none;
+    color: #a4a4a4;
+    padding: 20px;
+}
+
+.nav-list a:hover{
+    color: #fff;
+    transition: 0.9s;
+    font-weight: bold;
+}
+
+/* FIM NAV */
+
+.main{
+    width: 100%;
+    background-color: #494949;
+    height: calc(100vh - 80px);
+    background-image: url("../img/programador.png");
+    display: flex;
+    align-items: center;
+    padding: 10%;
+}
+.main h1{
+    color: #fff;
+    font-size: 54px;
+}
+
+.main p{
+    font-size:  24px;
+    color: #1e96fc;
+    margin-top: 10px;
+
+}
+.call-to-action{
+    cursor: pointer;
+    background-color: #fff;
+    border: 0;
+    padding: 14px;
+    border-radius: 4px;
+    font-size:  14px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.call-to-action:hover{
+    transform: scale(1.1);
+    transition: 0.9s;
+}
+
+.sobre {
+    display: flex;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    gap: 7%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sobre h2{
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+.minha-foto {
+    max-width: 500px;
+    border-radius: 20px;
+    
+}
+
+.projetos {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 0;
+}
+
+.lista-projetos {
+    width: 100;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.projetos img {
+    width: 22%;
+    border-radius: 10px;
+    margin-right: 0.5%;
+    margin-left: 0.5%;
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.projetos img:hover {
+    opacity: 1;
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+.projetos h2 {
+    font-size: 40px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.projetos p {
+    margin-bottom: 3%;
+}
